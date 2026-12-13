@@ -1,6 +1,6 @@
 {
-  "units": "F",
-  "timeFormat": "12h",
+  "units": "C",
+  "timeFormat": "24h",
   "idleResetSeconds": 60,
   "nightMode": {
     "enabled": true,
@@ -18,14 +18,14 @@
   },
   "slides": {
     "weather": true,
-    "stocks": true,
-    "calendar": true,
-    "world": true,
-    "news": true,
-    "photos": true
+    "stocks": false,
+    "calendar": false,
+    "world": false,
+    "news": false,
+    "photos": false
   },
   "carousel": {
-    "autoRotate": true,
+    "autoRotate": false,
     "intervalSeconds": 15,
     "manualPauseSeconds": 60,
     "schedule": [
@@ -62,73 +62,25 @@
     }
   },
   "world": {
-    "homeCurrency": "USD",
+    "homeCurrency": "EUR",
     "currencies": ["EUR", "CNY", "JPY", "GBP", "SGD", "AUD"]
   },
   "cities": [
     {
-      "id": "sunnyvale",
-      "name": "Sunnyvale",
-      "region": "CA",
-      "lat": 37.3688,
-      "lon": -122.0363,
-      "timezone": "America/Los_Angeles"
+      "id": "sipoo",
+      "name": "Sipoo",
+      "region": "FI",
+      "lat": 60.3769,
+      "lon": 25.2619,
+      "timezone": "Europe/Helsinki"
     },
     {
-      "id": "los-angeles",
-      "name": "Los Angeles",
-      "region": "CA",
-      "lat": 34.0522,
-      "lon": -118.2437,
-      "timezone": "America/Los_Angeles"
-    },
-    {
-      "id": "new-york",
-      "name": "New York",
-      "region": "NY",
-      "lat": 40.7128,
-      "lon": -74.006,
-      "timezone": "America/New_York"
-    },
-    {
-      "id": "shanghai",
-      "name": "Shanghai",
-      "region": "CN",
-      "lat": 31.2304,
-      "lon": 121.4737,
-      "timezone": "Asia/Shanghai"
-    },
-    {
-      "id": "tokyo",
-      "name": "Tokyo",
-      "region": "JP",
-      "lat": 35.6762,
-      "lon": 139.6503,
-      "timezone": "Asia/Tokyo"
-    },
-    {
-      "id": "london",
-      "name": "London",
-      "region": "UK",
-      "lat": 51.5072,
-      "lon": -0.1276,
-      "timezone": "Europe/London"
-    },
-    {
-      "id": "singapore",
-      "name": "Singapore",
-      "region": "SG",
-      "lat": 1.3521,
-      "lon": 103.8198,
-      "timezone": "Asia/Singapore"
-    },
-    {
-      "id": "sydney",
-      "name": "Sydney",
-      "region": "AU",
-      "lat": -33.8688,
-      "lon": 151.2093,
-      "timezone": "Australia/Sydney"
+      "id": "helsinki",
+      "name": "Helsinki",
+      "region": "FI",
+      "lat": 60.1699,
+      "lon": 24.9384,
+      "timezone": "Europe/Helsinki"
     }
   ],
   "stocks": {
